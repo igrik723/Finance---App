@@ -1,0 +1,114 @@
+.titleContainer {
+    margin-top: 100px;
+
+    opacity: 0;
+    transform: translateY(200px);
+    transition: all 0.7s ease;
+
+    @media(max-width: 700px) {
+        margin-top: 40px;
+    }
+}
+
+.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.glitchTitle {
+    text-align:right;
+    margin-bottom: 20px;
+
+    @media(max-width: 450px) {
+            font-size: 50px;
+            text-align: center;
+    }
+}
+
+.creatorsContainer {
+    display: flex;
+    max-width: 1200px;
+    display: flex;
+    align-items: center;
+
+    @media(max-width: 775px) {
+        flex-direction: column-reverse;
+        justify-content: center;
+    }
+}
+
+
+.quoteVisible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+.quote {
+    font-size: 57px;
+    font-style: italic;
+    color: white;
+    line-height: 1.5;
+
+    @media(max-width: 945px) {
+        font-size: 40px;
+    }
+
+    @media(max-width: 775px) {
+        margin-top: 25px;
+    }
+
+    @media(max-width: 450px) {
+        font-size: 25px;
+    }
+}
+
+cite {
+    color: white;
+    font-size: 24px;
+
+    @media(max-width: 450px) {
+        font-size: 15px;
+    }
+}
+
+.infoContainer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-left: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.avatar {
+   height: 350px;
+   width: 350px; 
+
+   @media(max-width: 450px) {
+        height: 200px;
+        width: 200px;
+    }
+}
+
+
+.title {
+    font-weight: 400;
+    color: white
+}
+
+.socialLink {
+    color: white;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    font-size: 20px;
+}
+
+.socialLink:not(:last-child) {
+    margin-top: 10px;
+}
+
+.icon {
+    height: 30px;
+    width: 30px;
+}

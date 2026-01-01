@@ -1,0 +1,31 @@
+.statisticContainer {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.statisticWrapper {
+    padding: 0 30px;
+}
+
+.mainTitle {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.cardsContainer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+    align-items: start;
+
+    @media(max-width: 845px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media(max-width: 635px) {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}

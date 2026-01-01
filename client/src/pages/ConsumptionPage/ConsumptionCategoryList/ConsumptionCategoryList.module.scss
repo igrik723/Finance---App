@@ -1,0 +1,18 @@
+.consumptionList {
+   width: 300px;
+
+   @media(max-width: 425px) {
+    width: 200px;
+   }
+}
+
+.select{
+    color: white !important;
+}
+
+.title {
+    font-family: 'San Francisco', sans-serif;
+    font-weight: 100;
+    color: white !important; 
+    margin-bottom: 5px;
+}

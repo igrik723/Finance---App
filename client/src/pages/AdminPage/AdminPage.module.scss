@@ -1,0 +1,63 @@
+.AdminPageContainer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0 30px;
+  @media (max-width: 845px) {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+.listItemWrapper:not(last-child) {
+  margin-bottom: 30px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.Field {
+  margin-bottom: 10px !important;
+  border-radius: 8px;
+  input {
+    color: white;
+  }
+}
+
+.title {
+  font-size: 30px;
+  color: white;
+  padding-bottom: 20px;
+}
+
+.listItemName {
+  font-family: "San Francisco", sans-serif;
+  font-size: 40px;
+  color: white;
+}
+
+.editIcon,
+.xIcon {
+  margin-left: 20px;
+  transition: border 0.3s ease;
+  border-radius: 7px;
+  display: inline-block;
+}
+
+.editIcon:hover,
+.xIcon:hover {
+  border: 1px solid white;
+}
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.btn {
+  height: 40px !important;
+  margin-left: 10px !important;
+}

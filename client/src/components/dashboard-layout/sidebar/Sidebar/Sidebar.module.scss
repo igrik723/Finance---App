@@ -1,0 +1,48 @@
+.asideWrapper {
+    border-right: white 1px solid;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+.wrapper {
+    width: 100%;
+    z-index: 100;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border-bottom: white 1px solid;
+    padding: 20px;
+    width: 100%;
+}
+
+.logo {
+    font-family: 'San Francisco', sans-serif;
+    font-weight: bold;
+    color: white;
+    font-size: 30px;
+
+    @media(max-width: 1125px) {
+        font-size: 19px;
+    }
+}
+
+.menuWrapper {
+    position: relative;
+}
+
+.footer {
+    color: white;
+    opacity: 40%;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.burger {
+    display: none;
+}

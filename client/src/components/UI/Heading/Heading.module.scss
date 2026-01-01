@@ -1,0 +1,22 @@
+.Heading {
+    padding: 0 30px 0 30px;
+    font-family: 'San Francisco', sans-serif;
+    font-size: 35px;
+    font-weight: bolder;
+    color: white;
+    margin-bottom: 30px;
+
+    @media(max-width: 485px) {
+        font-size: 23px;
+    }
+
+    @media(max-width: 410px) {
+        font-size: 17px;
+    }
+}
+
+
+.border {
+    margin-top: 5px;
+    border-bottom: 1px solid white;
+}

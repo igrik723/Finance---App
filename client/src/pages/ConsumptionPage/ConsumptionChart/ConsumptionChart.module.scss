@@ -1,0 +1,23 @@
+.consumptionChart {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  align-items: center;
+  justify-content: center;
+  color: white !important;
+}
+
+.chartContainer {
+  height: 400px;
+  width: 100%;
+}
+
+.pickerContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.picker {
+  width: 200px;
+}

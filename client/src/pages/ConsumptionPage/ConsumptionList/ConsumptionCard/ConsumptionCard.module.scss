@@ -1,0 +1,27 @@
+.consumptionCard {
+  max-width: 500px;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 20px;
+  font-size: 20px;
+  background-color: rgb(57, 55, 55);
+  border-radius: 10px;
+}
+
+.cardContainer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pencilIcon {
+    transition: all 0.3s ease;
+}
+
+.pencilIcon:hover{
+    transform: scale(1.2);
+}

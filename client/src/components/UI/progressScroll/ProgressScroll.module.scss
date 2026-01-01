@@ -1,0 +1,14 @@
+.progressScroll {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 5px;
+    height: 100vh;
+    background-color: rgb(50, 50, 195);
+    z-index: 1000;
+    transform-origin: top;
+
+    @media(max-width: 325px) {
+        width: 3px;
+    }
+}

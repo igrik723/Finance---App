@@ -1,0 +1,23 @@
+.dashboardLayout {
+  display: grid;
+  grid-template-columns: 1.5fr 6fr;
+  min-height: 100vh;
+
+  @media (max-width: 850px) {
+    display: block; // на мобилке грид убираем, чтобы main занимал всю ширину
+  }
+}
+
+.mobileSidebar {
+  @media (max-width: 850px) {
+    position: fixed; // фиксированное позиционирование
+    height: 100vh;
+    background: #1a1a1a;
+    z-index: 1000;
+  }
+}
+
+.main {
+  overflow-x: hidden;
+  position: relative;
+}

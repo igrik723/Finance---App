@@ -1,0 +1,72 @@
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+    padding: 0 20px;
+}
+
+.FormContainer {
+    display: flex;
+    flex-direction: column;
+}
+
+.Form {
+    border: 2px solid #1976d2;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.Field {
+    width: 300px;
+    margin-bottom: 10px !important;
+    border-radius: 8px;
+    input {
+            color: white;
+            
+    }
+
+    @media(max-width: 485px) {
+        width: 250px;
+    }
+
+    @media(max-width: 410px) {
+        width: 200px;
+    }
+    
+}
+
+.ButtonContainer {
+    display: flex;
+    justify-content: space-between;
+}
+
+.Button {
+    width: 140px;
+
+    @media(max-width: 485px) {
+        width: 100px;
+    }
+
+    @media(max-width: 410px) {
+        width: 90px;
+    }
+}
+
+.returnLink {
+    margin-top: 10px;
+    display: flex;
+    gap: 3px;
+    align-items: center;
+    color: white;
+}
+
+.returnLink:hover {
+    text-decoration: underline;
+}
+
+.adaptiveHeading{
+    font-size: 20px;
+}

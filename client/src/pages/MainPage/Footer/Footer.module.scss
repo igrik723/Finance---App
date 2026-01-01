@@ -1,0 +1,138 @@
+.footer {
+    border-top: 1px solid gray;
+    border-bottom: 1px solid gray;
+    margin-top: 100px;
+    color: white;
+    width: 100vw;
+}
+
+.logo {
+    font-family: 'Arial Narrow';
+    font-size: 200px;
+
+}
+
+.footerContainer {
+    padding: 0 20px 0 20px;
+    display: flex;
+    justify-content: space-between;
+
+    @media(max-width: 990px) {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        
+    }
+
+    @media(max-width: 650px) {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    @media(max-width: 435px) {
+        gap: 40px;
+    }
+
+    
+}
+
+.info {
+    font-family: system-ui, -apple-system, sans-serif;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    h4 {
+        font-family: system-ui, sans-serif;
+        font-size: 18px;
+        font-weight: 700;
+    }
+    
+    a {
+        width: auto;
+        font-size: 14px;
+        font-weight: 600;
+    }
+    
+    p {
+        font-size: 14px;
+        font-weight: 600;  
+    }
+
+    a:hover,
+    p:hover {
+        cursor: pointer;
+        text-decoration: underline;  
+    }
+
+    @media(max-width: 435px) {
+        margin-top: 10px;
+        h4{
+            font-size: 12px;
+        }
+
+        a {
+            font-size: 8px;
+        }
+
+        p {
+            font-size: 7px;
+        }
+    }
+ 
+}
+
+.infoServices {
+    @media(max-width: 435px) {
+        padding-top: 35px;
+    }
+}
+
+.phone:hover{
+    cursor: auto;
+    text-decoration: none;
+}
+
+.email:hover{
+    cursor: auto;
+    text-decoration: none;
+}
+
+
+
+
+
+.iconsContainer {
+    display: flex;
+    align-items: center;
+}
+
+
+
+.iconsTitle {
+    padding-left: 10px;
+
+    @media(max-width: 650px) {
+        padding-left: 0;
+    }
+}
+
+.iconVk {
+    width: 80px;
+    height: 80px;
+    transition: scale, 0.5s ease;
+}
+
+.iconVk:hover {
+    transform: scale(1.3);
+}
+
+.iconTg {
+    width: 70px;
+    height: 70px;
+    transition: scale, 0.5s ease;
+}
+
+.iconTg:hover {
+    transform: scale(1.3);
+}
+

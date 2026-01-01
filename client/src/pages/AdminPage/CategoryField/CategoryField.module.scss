@@ -1,0 +1,28 @@
+.Container {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.FieldsContainer {
+    display: flex;
+}
+
+.Field {
+    margin-bottom: 10px !important;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.icon {
+    color:white;
+    transition: padding 0.3s;
+    margin-left: 4px;
+}
+
+.icon:hover {
+    border: 1px solid white;
+    border-radius: 8px;
+    padding: 4px;
+}
+

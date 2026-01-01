@@ -1,0 +1,38 @@
+.profile {
+    font-family: 'San Francisco', sans-serif;
+    color: white;
+    position: absolute;
+    top: 25px;
+    right: 30px;
+
+    @media(max-width: 890px) {
+        position: static;
+        margin: 10px 0 0 33px;
+    }
+}
+
+.textWrapper {
+    display: flex;
+    align-items: center;
+}
+
+.textName {
+    font-size: 20px;
+}
+
+.textEmail {
+    font-size: 20px;
+    opacity: 40%;
+}
+
+.icon {
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    width: 50px;
+    height: 50px;
+    font-size: 40px;
+    background-color: rgb(119, 119, 119);
+}

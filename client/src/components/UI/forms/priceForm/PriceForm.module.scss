@@ -1,0 +1,30 @@
+.consumptionPrice {
+    width: 300px;
+
+    @media(max-width: 425px) {
+        width: 200px;
+    }
+}
+
+.input {
+    margin-left: 3px !important;
+    margin-top: 30px !important;
+}
+
+.inputText {
+    color: white !important;
+}
+
+.noSpin {
+    input[type="number"] {
+        -moz-appearance: textfield;
+        /* Firefox */
+    
+        &::-webkit-inner-spin-button,
+        &::-webkit-outer-spin-button {
+                -webkit-appearance: none;
+                /* Chrome, Safari, Edge */
+                margin: 0;
+        }
+     }
+}

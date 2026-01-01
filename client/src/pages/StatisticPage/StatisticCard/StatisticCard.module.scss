@@ -1,0 +1,33 @@
+.statisticCard {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 20px;
+    font-size: 20px;
+    background-color: rgb(57, 55, 55);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+
+.statisticCard:hover {
+    transform: scale(0.9);
+}
+
+.categoryWrapper {
+    overflow: hidden;
+    transition: height 0.4s ease;
+}
+
+.categoryInfo {
+    margin: 10px;
+    font-size: 17px;
+}
+
+.categoryInfoItem {
+    margin-top: 5px;
+}
+
